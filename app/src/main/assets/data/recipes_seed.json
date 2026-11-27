@@ -1,0 +1,3715 @@
+[
+  {
+    "title": "قورمه سبزی سنتی",
+    "titleEn": "Ghormeh Sabzi",
+    "description": "خورشت اصیل ایرانی با سبزی معطر سرخ‌شده، لوبیا قرمز و لیمو عمانی",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 150,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی", "مجلسی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لوبیا قرمز", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "لیمو عمانی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": false},
+      {"name": "روغن", "quantity": 4, "unit": "spoon", "isEssential": false, "isOptional": false},
+      {"name": "شنبلیله خشک", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز خردشده را با روغن و زردچوبه تفت دهید تا طلایی شود، سپس گوشت خورشتی را اضافه کنید.", "durationSeconds": 480},
+      {"instruction": "سبزی خورشتی را با حرارت ملایم سرخ کنید تا تیره و خوش‌عطر شود و به گوشت بیفزایید.", "durationSeconds": 900},
+      {"instruction": "لوبیا قرمز خیس‌خورده و آب جوش اضافه کنید و اجازه دهید با حرارت ملایم جا بیفتد.", "durationSeconds": 3600},
+      {"instruction": "لیمو عمانی سوراخ‌شده و نمک را در ۳۰ دقیقه پایانی اضافه کنید تا خورشت به روغن بیفتد.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "خورشت قیمه سیب زمینی",
+    "titleEn": "Khoresh Gheymeh",
+    "description": "خورشت محبوب با لپه، گوشت گوسفندی، رب گوجه، لیمو عمانی و سیب‌زمینی سرخ‌کرده",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 90,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی", "مجلسی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "لیمو عمانی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "دارچین", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز نگینی را با زردچوبه تفت دهید و گوشت را اضافه کرده رنگ آن که عوض شد، لپه شسته را بیفزایید.", "durationSeconds": 420},
+      {"instruction": "رب گوجه را جداگانه تفت دهید و همراه آب جوش به قابلمه اضافه کنید.", "durationSeconds": 2400},
+      {"instruction": "لیمو عمانی، دارچین و زعفران دم‌کرده را در ۲۰ دقیقه آخر اضافه کنید.", "durationSeconds": 1200},
+      {"instruction": "سیب‌زمینی خلالی را سرخ کرده و هنگام سرو روی خورشت بریزید.", "durationSeconds": 480}
+    ]
+  },
+  {
+    "title": "خورشت قیمه بادمجان",
+    "titleEn": "Gheymeh Bademjan",
+    "description": "ترکیب لذیذ قیمه اصیل با بادمجان سرخ‌شده طلایی و غوره یا لیمو عمانی",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 90,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "بادمجان", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "لیمو عمانی", "quantity": 3, "unit": "piece", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "بادمجان‌ها را پوست کنده، نمک بزنید و پس از گرفتن تلخی در روغن سرخ کنید.", "durationSeconds": 600},
+      {"instruction": "پایه خورشت قیمه را با پیاز، گوشت، لپه و رب گوجه بپزید.", "durationSeconds": 3000},
+      {"instruction": "بادمجان‌های سرخ‌شده و گوجه حلقه‌ای را روی خورشت بچینید تا ۱۵ دقیقه جا بیفتد.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "خورشت فسنجان",
+    "titleEn": "Fesenjan",
+    "description": "خورشت مجلسی شمال و سراسر ایران با مغز گردوی آسیاب‌شده، رب انار و مرغ یا گوشت",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 150,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["خورشت", "مجلسی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گردو", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 600, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "رب انار", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "شکر", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گردوی چرخ‌شده را در قابلمه با حرارت ملایم تفت دهید و سپس آب سرد و یخ اضافه کنید تا روغن بیندازد.", "durationSeconds": 3600},
+      {"instruction": "تکه‌های مرغ را با پیاز و زردچوبه کمی تفت داده و به خورشت اضافه کنید.", "durationSeconds": 600},
+      {"instruction": "رب انار و زعفران را اضافه کنید و ۴۵ دقیقه با شعله بسیار ملایم بپزید.", "durationSeconds": 2700}
+    ]
+  },
+  {
+    "title": "خورشت کرفس",
+    "titleEn": "Khoresh Karafs",
+    "description": "خورشت معطر با ساقه کرفس، نعناع و جعفری سرخ‌شده و آبلیمو تازه",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 120,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "کرفس", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 3, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "لیمو عمانی", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز و گوشت را با زردچوبه تفت داده و با آب جوش بپزید.", "durationSeconds": 2400},
+      {"instruction": "کرفس خردشده و سبزی نعناع و جعفری را سرخ کرده و به گوشت بیفزایید.", "durationSeconds": 900},
+      {"instruction": "آبلیمو و نمک را اضافه کرده تا خورشت کاملاً جا بیفتد.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "خورشت بامیه",
+    "titleEn": "Khoresh Bamieh",
+    "description": "خورشت خوش‌طعم تابستانی با بامیه تازه، رب گوجه، سیر و آبغوره",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 80,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "بامیه", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت را با پیاز، سیر و زردچوبه تفت داده و با رب گوجه بپزید.", "durationSeconds": 2700},
+      {"instruction": "بامیه‌های شسته و سرزده را کمی تفت دهید تا لعاب نیندازند و به خورشت اضافه کنید.", "durationSeconds": 900},
+      {"instruction": "با شعله ملایم ۲۰ دقیقه بپزید و آبلیمو بیفزایید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "خورشت آلو اسفناج",
+    "titleEn": "Aloo Esfenaj",
+    "description": "خورشت ملس و مقوی با اسفناج تازه و آلو بخارا",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 75,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "اسفناج", "quantity": 600, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "آلو بخارا", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز را تفت داده و مرغ را با زردچوبه و کمی آب نیم‌پز کنید.", "durationSeconds": 1500},
+      {"instruction": "اسفناج خردشده را تفت دهید تا آبش کشیده شود و به همراه آلو بخارا اضافه کنید.", "durationSeconds": 1200},
+      {"instruction": "زعفران را افزوده و با شعله ملایم جا بیندازید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "خورشت به آلو",
+    "titleEn": "Khoresh Beh Aloo",
+    "description": "خورشت معطر پاییزی با میوه به، آلو، لپه و زعفران",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 90,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "به", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آلو بخارا", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 80, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز، گوشت و لپه را تفت داده و با رب گوجه و آب بپزید.", "durationSeconds": 2400},
+      {"instruction": "به خردشده را با کره یا روغن کمی تفت دهید تا طلایی شود.", "durationSeconds": 420},
+      {"instruction": "به، آلو بخارا و زعفران را در نیم‌ساعت آخر به خورشت بیفزایید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "خورشت ریواس",
+    "titleEn": "Khoresh Rivas",
+    "description": "خورشت بهاری ترش و خوش‌عطر با ساقه ریواس، نعناع و جعفری",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 75,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "ریواس", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "پیاز و گوشت را تفت داده و بپزید تا نرم شود.", "durationSeconds": 2700},
+      {"instruction": "نعناع و جعفری سرخ‌شده را اضافه کنید.", "durationSeconds": 600},
+      {"instruction": "ریواس خردشده را در ۱۵ دقیقه آخر اضافه کنید تا له نشود.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "خورشت کنگر",
+    "titleEn": "Khoresh Kangar",
+    "description": "خورشت بهاری مقوی با کنگر تازه و سبزی نعناع و جعفری",
+    "prepTimeMinutes": 35,
+    "cookTimeMinutes": 90,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "کنگر", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 80, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "کنگرها را پاک کرده، شسته و در روغن تفت دهید.", "durationSeconds": 600},
+      {"instruction": "گوشت پخته‌شده با پیاز را همراه سبزی و کنگر روی شعله ملایم بگذارید.", "durationSeconds": 1800},
+      {"instruction": "در پایان آبلیمو و نمک را تنظیم کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "خورشت خلال بادام کرمانشاهی",
+    "titleEn": "Khoresh Khalal",
+    "description": "خورشت اصیل کرمانشاه با خلال بادام، گوشت ریز، زرشک سیاه و زعفران",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 110,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["خورشت", "مجلسی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "بادام", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زرشک", "quantity": 80, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "لیمو عمانی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "خلال بادام را با گلاب و زعفران خیس کنید تا عطر بگیرد.", "durationSeconds": 900},
+      {"instruction": "گوشت ریز خردشده را با پیاز و رب گوجه تفت داده و بپزید.", "durationSeconds": 3600},
+      {"instruction": "خلال بادام، لیمو عمانی و زرشک تفت‌داده را در ۲۰ دقیقه آخر اضافه کنید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "خورشت ماست اصفهانی",
+    "titleEn": "Khoresh Mast",
+    "description": "پیش‌غذا یا دسر سنتی و مجلسی اصفهان با ماست چکیده، گوشت گردن، زعفران و گلاب",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 120,
+    "difficulty": "HARD",
+    "servings": 6,
+    "tags": ["مجلسی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "ماست", "quantity": 1000, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 3, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زرشک", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گوشت گردن را بپزید و کاملاً بکوبید تا کش‌دار شود.", "durationSeconds": 3600},
+      {"instruction": "ماست چکیده، زرده تخم‌مرغ و شکر را روی حرارت ملایم هم بزنید تا غلیظ شود.", "durationSeconds": 1200},
+      {"instruction": "گوشت کوبیده، زعفران و گلاب را مخلوط کرده و خنک سرو کنید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "خورشت گوجه‌سبز (آلوچه)",
+    "titleEn": "Khoresh Gojeh Sabz",
+    "description": "خورشت ترش و بهاری با گوجه سبز، نعناع، جعفری و مرغ یا گوشت",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 60,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "سریع"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوجه سبز", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "پیاز و مرغ را با زردچوبه تفت داده و بپزید.", "durationSeconds": 1800},
+      {"instruction": "سبزی نعناع و جعفری سرخ‌شده و گوجه‌سبزها را در ۲۰ دقیقه پایانی اضافه کنید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "خورشت هویج تبریزی",
+    "titleEn": "Khoresh Havij",
+    "description": "خورشت اصیل آذربایجان با هویج خلالی سرخ‌شده، آلو، زعفران و مرغ یا گوشت",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 75,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "هویج", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "آلو بخارا", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1.5, "unit": "spoon", "isEssential": false, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "هویج‌های خلالی را در روغن تفت دهید تا نرم و طلایی شوند.", "durationSeconds": 600},
+      {"instruction": "مرغ را با پیاز و رب گوجه بپزید، سپس هویج، آلو و زعفران را اضافه کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "خورشت قارچ و مرغ گیاهی‌طور",
+    "titleEn": "Mushroom Tomato Stew",
+    "description": "خورشت سریع و سبک با قارچ، فلفل دلمه‌ای و سس گوجه زعفرانی",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 35,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["خورشت", "سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "قارچ", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "فلفل دلمه‌ای", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "پیاز و فلفل دلمه‌ای را تفت دهید و قارچ ورقه‌ای را با شعله بالا اضافه کنید.", "durationSeconds": 480},
+      {"instruction": "رب گوجه، زردچوبه و کمی آب جوش افزوده تا سس غلیظ شود.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "خورشت لوبیا سبز",
+    "titleEn": "Green Bean Stew",
+    "description": "خورشت خانگی خوش‌طعم با لوبیا سبز تازه، هویج، رب گوجه و گوشت",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 70,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "لوبیا سبز", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "هویج", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت و پیاز را تفت داده و بپزید.", "durationSeconds": 2400},
+      {"instruction": "لوبیا سبز و هویج را سرخ کرده و همراه رب گوجه به خورشت اضافه کنید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "خورشت کدو حلوایی",
+    "titleEn": "Pumpkin Stew",
+    "description": "خورشت پاییزی گرم و ملس با کدو حلوایی، لپه، آلو و دارچین",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 60,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "کدو حلوایی", "quantity": 600, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آلو بخارا", "quantity": 80, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "دارچین", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز را تفت داده و لپه را با زردچوبه و آب بپزید.", "durationSeconds": 1500},
+      {"instruction": "مکعب‌های کدو حلوایی تفت‌داده‌شده، آلو و زعفران را اضافه کنید تا بپزد.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "قیمه نثار قزوین",
+    "titleEn": "Gheymeh Nesar",
+    "description": "غذای مجلسی و معروف قزوین با برنج زعفرانی، گوشت قیمه‌ای، خلال بادام، پسته و زرشک",
+    "prepTimeMinutes": 35,
+    "cookTimeMinutes": 90,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["مجلسی", "سنتی", "پلو"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زرشک", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "بادام", "quantity": 80, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پسته", "quantity": 60, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "رب گوجه", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت ریز خردشده را با پیاز، رب گوجه، هل و دارچین بپزید تا غلیظ شود.", "durationSeconds": 3000},
+      {"instruction": "برنج را آبکش کرده و با زعفران دم بگذارید.", "durationSeconds": 1800},
+      {"instruction": "خلال بادام، پسته و زرشک را با کره تفت داده و روی پلو و گوشت تزیین کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "باقالی قاتق گیلانی",
+    "titleEn": "Baghali Ghatogh",
+    "description": "خورشت سریع و معطر شمالی با لوبیا کشاورزی (پاچ باقلا)، شوید، سیر و تخم‌مرغ",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 35,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["خورشت", "گیاهی", "سریع"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "باقالی", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 30, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "سیر له‌شده، شوید و زردچوبه را در کره تفت دهید و باقالی را بیفزایید.", "durationSeconds": 420},
+      {"instruction": "آب اضافه کرده و ۲۰ دقیقه بپزید تا باقالی نرم شود.", "durationSeconds": 1200},
+      {"instruction": "تخم‌مرغ‌ها را روی خورشت بشکنید و در قابلمه را ببندید تا ببندد.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "میرزا قاسمی",
+    "titleEn": "Mirza Ghasemi",
+    "description": "خوراک دودی و اصیل گیلان با بادمجان کبابی، سیر فراوان، گوجه فرنگی و تخم‌مرغ",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 30,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 5, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "روغن", "quantity": 3, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "بادمجان‌ها را کبابی کرده، پوست بگیرید و ساطوری کنید.", "durationSeconds": 600},
+      {"instruction": "سیر رنده‌شده را تفت دهید، گوجه‌فرنگی پوره و زردچوبه اضافه کنید.", "durationSeconds": 480},
+      {"instruction": "بادمجان کبابی را افزوده و پس از به روغن افتادن، تخم‌مرغ‌ها را داخل آن مخلوط کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "زرشک‌پلو با مرغ",
+    "titleEn": "Zereshk Polo ba Morgh",
+    "description": "محبوب‌ترین غذای مجلسی ایرانی؛ مرغ زعفرانی با سس رب و برنج تزیین‌شده با زرشک",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 75,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 800, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زرشک", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مرغ را سرخ کرده و با پیاز، رب گوجه، فلفل دلمه و زعفران بپزید.", "durationSeconds": 2700},
+      {"instruction": "برنج را آبکش کرده و با روغن و آب دم بگذارید.", "durationSeconds": 1800},
+      {"instruction": "زرشک را با کره و کمی شکر و زعفران تفت دهید و روی پلو بریزید.", "durationSeconds": 240}
+    ]
+  },
+  {
+    "title": "باقالی‌پلو با ماهیچه",
+    "titleEn": "Baghali Polo",
+    "description": "برنج معطر با باقالی سبز و شوید تازه همراه ماهیچه یا مرغ زعفرانی",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 150,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "باقالی", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 700, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 4, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "ماهیچه را با پیاز، سیر، زردچوبه و زعفران ۲ ساعت آرام بپزید.", "durationSeconds": 7200},
+      {"instruction": "برنج را با باقالی آبکش کرده و لابه‌لا شوید و زعفران ریخته دم بگذارید.", "durationSeconds": 2100}
+    ]
+  },
+  {
+    "title": "سبزی‌پلو با ماهی",
+    "titleEn": "Sabzi Polo ba Mahi",
+    "description": "غذای سنتی شب عید با پلو سبزی معطر و ماهی سرخ‌شده در ادویه زعفرانی",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 60,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "سنتی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "ماهی", "quantity": 800, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی پلو", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 4, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "ماهی را با آبلیمو، زعفران، سیر و نمک مزه‌دار کرده و در روغن سرخ کنید.", "durationSeconds": 720},
+      {"instruction": "برنج و سبزی پلو را آبکش کرده و با کره دم بیندازید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "لوبیاپلو شیرازی و تهرانی",
+    "titleEn": "Lubia Polo",
+    "description": "پلو مخلوط پرطرفدار با لوبیا سبز، گوشت چرخ‌کرده، رب گوجه و ادویه دارچین",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 60,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "لوبیا سبز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "دارچین", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز و گوشت چرخ‌کرده را تفت دهید، سپس لوبیا سبز و رب گوجه و دارچین را بیفزایید.", "durationSeconds": 900},
+      {"instruction": "برنج را آبکش کرده و با مایه لوبیاپلو و زعفران لایه‌لایه دم کنید.", "durationSeconds": 2100}
+    ]
+  },
+  {
+    "title": "عدس‌پلو با کشمش و خرما",
+    "titleEn": "Adas Polo",
+    "description": "پلو مقوی با عدس پخته‌شده، پیاز داغ، کشمش پلویی و خرما",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 55,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "عدس", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کشمش", "quantity": 100, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "خرما", "quantity": 100, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "عدس را بجوشانید تا نیم‌پز شود بدون آنکه له گردد.", "durationSeconds": 900},
+      {"instruction": "برنج و عدس را با هم دم بگذارید و کشمش و پیاز داغ را جدا تفت دهید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "آلبالوپلو",
+    "titleEn": "Albaloo Polo",
+    "description": "پلو ملس و مجلسی با آلبالو شیرین‌شده و کوفته‌قلقلی یا مرغ زعفرانی",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 60,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "آلبالو", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "زعفران", "quantity": 1.5, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "پسته", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "آلبالوی هسته‌گرفته را با شکر بجوشانید تا شربت آن غلیظ شود.", "durationSeconds": 720},
+      {"instruction": "گوشت چرخ‌کرده را با پیاز رنده‌شده قلقلی کرده و سرخ کنید.", "durationSeconds": 480},
+      {"instruction": "برنج آبکش‌شده را با آلبالو و زعفران دم بگذارید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "مرصع‌پلو",
+    "titleEn": "Morassa Polo",
+    "description": "پلو شاهانه و رنگین با زرشک، خلال پسته، بادام، پوست پرتقال شیرین و مرغ",
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 75,
+    "difficulty": "HARD",
+    "servings": 5,
+    "tags": ["پلو", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 700, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زرشک", "quantity": 80, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "بادام", "quantity": 60, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "پسته", "quantity": 60, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ را با پیاز و زعفران بپزید و ریش‌ریش یا تکه‌ای آماده کنید.", "durationSeconds": 2400},
+      {"instruction": "زرشک و خلال‌ها را در کره تفت داده و روی پلوی زعفرانی بچینید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "شیرین‌پلو",
+    "titleEn": "Shirin Polo",
+    "description": "پلو شیرین مجلسی با خلال پوست پرتقال، هویج، زعفران و مرغ",
+    "prepTimeMinutes": 35,
+    "cookTimeMinutes": 70,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "هویج", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 120, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 600, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "بادام", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "هویج خلالی را با شکر و زعفران بپزید تا شربت جذب شود.", "durationSeconds": 900},
+      {"instruction": "مرغ زعفرانی را بپزید و برنج را با مایه شیرین لایه‌لایه دم کنید.", "durationSeconds": 2100}
+    ]
+  },
+  {
+    "title": "ته‌چین مرغ زعفرانی",
+    "titleEn": "Tahchin Morgh",
+    "description": "کیک برنجی طلایی و ترد ایرانی با ماست، تخم‌مرغ، زعفران و سینه مرغ",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 75,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "زرشک", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مرغ پخته و ریش‌شده را با پیاز تفت دهید و با زرشک کنار بگذارید.", "durationSeconds": 1500},
+      {"instruction": "ماست چکیده، زرده تخم‌مرغ، زعفران و برنج آبکش‌شده را مخلوط کنید.", "durationSeconds": 300},
+      {"instruction": "نیمی از برنج را کف ظرف چرب‌شده ریخته، مرغ را وسط گذاشته و بقیه برنج را روی آن فشرده و ۶۰ دقیقه دم بگذارید.", "durationSeconds": 3600}
+    ]
+  },
+  {
+    "title": "استامبولی پلو",
+    "titleEn": "Estamboli Polo",
+    "description": "کته خوش‌رنگ با سیب‌زمینی نگینی، گوشت، رب گوجه و ادویه کاری",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 250, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "پیاز، گوشت و سیب‌زمینی نگینی را با رب گوجه و زردچوبه تفت دهید.", "durationSeconds": 600},
+      {"instruction": "برنج شسته و آب را اضافه کرده و به صورت کته دم بیندازید.", "durationSeconds": 2100}
+    ]
+  },
+  {
+    "title": "کلم‌پلو شیرازی",
+    "titleEn": "Kalam Polo Shirazi",
+    "description": "غذای سنتی شیراز با کلم قمری، سبزی معطر، برنج و کوفته‌قلقلی",
+    "prepTimeMinutes": 35,
+    "cookTimeMinutes": 60,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "کلم", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی پلو", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "کلم خلالی را تفت دهید و با سبزی معطر مخلوط کنید.", "durationSeconds": 600},
+      {"instruction": "گوشت را قلقلی و سرخ کرده و لایه برنج و کلم دم بگذارید.", "durationSeconds": 2100}
+    ]
+  },
+  {
+    "title": "هویج‌پلو",
+    "titleEn": "Havij Polo",
+    "description": "پلو خوش‌رنگ با هویج رشته‌ای، گوشت قلقلی یا مرغ و زعفران",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 55,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "هویج", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 250, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "هویج رنده یا خلالی را با کره و کمی دارچین تفت دهید.", "durationSeconds": 480},
+      {"instruction": "با برنج آبکش‌شده و قلقلی‌ها دم بگذارید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "رشته‌پلو سنتی",
+    "titleEn": "Reshteh Polo",
+    "description": "پلو سنتی با رشته پلویی، خرما، کشمش و پیاز داغ",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 50,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "رشته پلویی", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کشمش", "quantity": 100, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "خرما", "quantity": 100, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "در ۳ دقیقه آخر جوشیدن برنج، رشته پلویی را اضافه کرده و آبکش کنید.", "durationSeconds": 240},
+      {"instruction": "دم بگذارید و با کشمش و خرما و پیاز داغ سرو نمایید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "ماش‌پلو",
+    "titleEn": "Mash Polo",
+    "description": "پلو مقوی و سنتی با ماش سبز، زیره و گوشت یا مرغ",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 55,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "ماش", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زیره", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "ماش را نیم‌پز کنید تا شکفته نشود.", "durationSeconds": 900},
+      {"instruction": "با برنج، پیاز داغ و زیره دم بیندازید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "دمپختک باقالی زرد",
+    "titleEn": "Dampokhtak",
+    "description": "کته‌ای نرم و خوش‌عطر با لپه باقالی، زردچوبه و پیاز داغ",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["پلو", "گیاهی", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 2.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "لپه باقالی", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز و باقالی زرد را با زردچوبه تفت داده و با آب نیم‌پز کنید.", "durationSeconds": 900},
+      {"instruction": "برنج را اضافه کرده و کته بپزید و با نیمرو یا ترشی سرو کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "دمی گوجه‌فرنگی",
+    "titleEn": "Dami Gojeh",
+    "description": "کته سریع و دوست‌داشتنی ایرانی با پوره گوجه‌فرنگی تازه و سیب‌زمینی",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["پلو", "سریع", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 2.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 5, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "کره", "quantity": 30, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز و سیب‌زمینی نگینی را تفت داده و گوجه فرنگی رنده‌شده را اضافه کنید.", "durationSeconds": 480},
+      {"instruction": "برنج را اضافه کرده و با کره دم بیندازید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "شویدپلو با تن ماهی",
+    "titleEn": "Shevid Polo ba Ton",
+    "description": "غذای سریع، اقتصادی و خوش‌عطر با برنج، شوید و کنسرو تن ماهی",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["پلو", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تن ماهی", "quantity": 2, "unit": "pack", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "کنسرو تن ماهی را ۲۰ دقیقه در آب بجوشانید.", "durationSeconds": 1200},
+      {"instruction": "برنج و شوید را با کره دم کرده و با تن ماهی سرو کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "کته ساده زعفرانی با ته‌دیگ",
+    "titleEn": "Saffron Kateh",
+    "description": "برنج کته معطر با کره و زعفران دم‌کرده و ته‌دیگ طلایی",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["پلو", "گیاهی", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 2, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 40, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "نمک", "quantity": 1, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "برنج شسته را با آب و نمک روی حرارت بگذارید تا آب کشیده شود.", "durationSeconds": 600},
+      {"instruction": "کره و زعفران را روی برنج داده و ۳۰ دقیقه با دم‌کنی بپزید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "کباب کوبیده خانگی",
+    "titleEn": "Kabab Koobideh",
+    "description": "کباب کوبیده اصیل با مخلوط گوشت گوسفندی و گوساله، پیاز رنده‌شده و سماق",
+    "prepTimeMinutes": 35,
+    "cookTimeMinutes": 20,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["کباب", "مجلسی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 700, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 4, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "سماق", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز را رنده کرده و آب آن را کاملاً بگیرید، سپس با گوشت و نمک و فلفل ۱۰ دقیقه ورز دهید.", "durationSeconds": 600},
+      {"instruction": "مایه را ۲ ساعت در یخچال استراحت داده و روی سیخ یا در تابه گریل بپزید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "جوجه‌کباب زعفرانی",
+    "titleEn": "Joojeh Kabab",
+    "description": "تکه‌های لطیف مرغ خوابانده در زعفران، آبلیمو، پیاز و ماست",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["کباب", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 800, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 3, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 3, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "کره", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مرغ خردشده را با پیاز، زعفران، آبلیمو و روغن زیتون مزه‌دار کنید.", "durationSeconds": 300},
+      {"instruction": "روی منقل یا تابه گریل هر طرف را با کره ذوب‌شده کباب کنید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "کباب تابه‌ای",
+    "titleEn": "Kabab Tabei",
+    "description": "کباب سریع و خانگی در تابه با سس گوجه فرنگی و سماق",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 30,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["کباب", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گوشت را با پیاز رنده‌شده، نمک و فلفل ورز داده و کف تابه پهن و شیاردار کنید.", "durationSeconds": 480},
+      {"instruction": "گوجه‌فرنگی‌های حلقه‌ای و سس رب و زعفران را اضافه کرده و بپزید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "کباب برگ",
+    "titleEn": "Kabab Barg",
+    "description": "کباب لطیف راسته گوسفندی یا فیله گوساله با کره و زعفران",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 15,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["کباب", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 700, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 50, "unit": "g", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت را باریک برش زده، بکوبید و در آب پیاز و روغن زیتون بخوابانید.", "durationSeconds": 600},
+      {"instruction": "روی حرارت بالا سریع کباب کرده و با کره زعفرانی بپوشانید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "کباب بختیاری",
+    "titleEn": "Kabab Bakhtiari",
+    "description": "ترکیب دو رنگ و مجلسی فیله مرغ زعفرانی و فیله گوشت قرمز",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 20,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["کباب", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت و مرغ را جداگانه با پیاز، زعفران و ادویه مزه‌دار کنید.", "durationSeconds": 600},
+      {"instruction": "یک در میان به سیخ کشیده و کباب کنید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "کباب ترش گیلانی",
+    "titleEn": "Kabab Torsh",
+    "description": "کباب خوش‌طعم شمال با مغز گردو، رب انار و سبزی چوچاق یا جعفری",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 20,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["کباب", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 600, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "رب انار", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گردو آسیاب‌شده، رب انار، سیر و سبزی را مخلوط کرده و گوشت را در آن بخوابانید.", "durationSeconds": 600},
+      {"instruction": "تکه‌های گوشت را روی ذغال یا گریل بپزید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "دیزی آبگوشت سنتی",
+    "titleEn": "Abgoosht Dizi",
+    "description": "آبگوشت اصیل ایرانی با گوشت گوسفندی، نخود، لوبیا سفید، سیب‌زمینی و لیمو عمانی",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 180,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["سنتی", "آش و سوپ"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نخود", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لوبیا سفید", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت، نخود و لوبیای خیس‌خورده و پیاز را با آب فراوان روی شعله ملایم ۲ ساعت بپزید.", "durationSeconds": 7200},
+      {"instruction": "سیب‌زمینی، گوجه فرنگی و رب تفت‌داده را افزوده تا کاملاً جا بیفتد و سپس گوشت‌کوبیده سرو کنید.", "durationSeconds": 2400}
+    ]
+  },
+  {
+    "title": "تاس‌کباب",
+    "titleEn": "Tas Kabab",
+    "description": "خوراک لایه‌لایه بدون آب اضافی با گوشت، سیب‌زمینی، به، هویج و آلو",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 90,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سنتی", "خورشت"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 450, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آلو بخارا", "quantity": 100, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "به", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز، گوشت، سیب‌زمینی، به و گوجه حلقه‌ای را لایه‌لایه در قابلمه بچینید.", "durationSeconds": 600},
+      {"instruction": "با رب گوجه و ادویه روی شعله بسیار ملایم ۹۰ دقیقه بپزید.", "durationSeconds": 5400}
+    ]
+  },
+  {
+    "title": "ته‌انداز مرغ",
+    "titleEn": "Tah Andaz Morgh",
+    "description": "مرغ بریان و جاافتاده در قابلمه با پیاز، رب انار یا زعفران",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 60,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سنتی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 800, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "آلو بخارا", "quantity": 80, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "حلقه‌های پیاز را کف قابلمه چیده و مرغ مزه‌دار شده با زعفران را روی آن قرار دهید.", "durationSeconds": 300},
+      {"instruction": "با شعله ملایم و بدون افزودن آب زیاد بپزید تا مرغ با آب پیاز بریان شود.", "durationSeconds": 3600}
+    ]
+  },
+  {
+    "title": "مرغ ترش گیلانی",
+    "titleEn": "Morgh Torsh",
+    "description": "مرغ خوش‌عطر شمالی با سبزی معطر، لپه، سیر، تخم‌مرغ و آبغوره",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 75,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 700, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ را سرخ کرده و با لپه نیم‌پز و سبزی تفت‌داده بپزید.", "durationSeconds": 2400},
+      {"instruction": "تخم‌مرغ هم‌زده و آبلیمو را در ۱۰ دقیقه پایانی اضافه کنید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "اکبرجوجه با رب انار",
+    "titleEn": "Akbar Joojeh",
+    "description": "جوجه سرخ‌شده طلایی با کره فراوان و سس رب انار مازندرانی",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سنتی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 800, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 80, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "رب انار", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ را در آبلیمو و پیاز بخوابانید، سپس با کره و روغن روی شعله ملایم بپزید تا برشته شود.", "durationSeconds": 2400},
+      {"instruction": "با سس رب انار و پلو زعفرانی سرو کنید.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "شیشلیک شاندیز خانگی",
+    "titleEn": "Shishlik",
+    "description": "دنده گوسفندی لطیف خوابانده در پیاز، ماست و زعفران",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 25,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["کباب", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 900, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 4, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "دنده‌ها را با پیاز، ماست و زعفران حداقل ۴ ساعت استراحت دهید.", "durationSeconds": 300},
+      {"instruction": "روی حرارت یکنواخت کباب کرده و با کره ذوب‌شده سرو کنید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "کوکو سبزی مجلسی",
+    "titleEn": "Kuku Sabzi",
+    "description": "کوکوی سبز معطر با تره، جعفری، گشنیز، شوید، گردو و زرشک",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سریع", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "سبزی کوکو", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 5, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "زرشک", "quantity": 30, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "سیر", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "روغن", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "تخم‌مرغ‌ها را با نمک، فلفل، زردچوبه و سبزی کوکو هم بزنید و گردو و زرشک اضافه کنید.", "durationSeconds": 300},
+      {"instruction": "در تابه داغ با روغن بریزید و هر دو طرف را با شعله ملایم سرخ کنید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "کوکو سیب‌زمینی طلایی",
+    "titleEn": "Kuku Sibzamini",
+    "description": "کوکوی ترد و سریع با سیب‌زمینی پخته یا خام رنده‌شده، پیاز و زعفران",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "سیب‌زمینی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": false},
+      {"name": "زعفران", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "سیب‌زمینی آب‌پز را رنده کرده و با تخم‌مرغ، پیاز رنده‌شده و ادویه مخلوط کنید.", "durationSeconds": 300},
+      {"instruction": "قاشقی یا یک‌تکه در تابه با روغن داغ دو طرف را سرخ کنید.", "durationSeconds": 720}
+    ]
+  },
+  {
+    "title": "کتلت گوشت و سیب‌زمینی",
+    "titleEn": "Kotlet",
+    "description": "کتلت ترد و خانگی ایرانی مناسب شام و پیک‌نیک",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 30,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سریع", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آرد سوخاری", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "سیب‌زمینی و پیاز رنده‌شده آب‌گرفته را با گوشت چرخ‌کرده، تخم‌مرغ و ادویه خوب ورز دهید.", "durationSeconds": 420},
+      {"instruction": "در روغن داغ شکل داده و هر دو طرف را سرخ کنید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "شامی رودباری",
+    "titleEn": "Shami Roudbari",
+    "description": "شامی خوش‌عطر شمالی با سبزی معطر و سس گوجه فرنگی و آبغوره",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 35,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت، پیاز و سبزی ساطوری را ورز داده و به شکل دایره‌های توخالی سرخ کنید.", "durationSeconds": 720},
+      {"instruction": "در سس رب گوجه و آبغوره ۱۵ دقیقه بپزید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "شامی لپه تبریزی",
+    "titleEn": "Shami Lappeh",
+    "description": "شامی پوک و خوش‌طعم با لپه پخته، گوشت و زعفران",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 30,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "لپه", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "لپه پخته و چرخ‌شده را با گوشت، پیاز و تخم‌مرغ مخلوط و ورز دهید.", "durationSeconds": 480},
+      {"instruction": "حلقه‌ای شکل داده و در روغن داغ سرخ کنید.", "durationSeconds": 720}
+    ]
+  },
+  {
+    "title": "کوکو بادمجان",
+    "titleEn": "Kuku Bademjan",
+    "description": "کوکوی نرم و خوشمزه با بادمجان سرخ یا کبابی و پنیر یا گردو",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["گیاهی", "سریع"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "گردو", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "بادمجان پخته و له‌شده را با پیاز داغ، تخم‌مرغ و ادویه مخلوط کنید.", "durationSeconds": 300},
+      {"instruction": "در تابه چرب‌شده هر دو طرف را سرخ کنید.", "durationSeconds": 720}
+    ]
+  },
+  {
+    "title": "کوکو لوبیا سبز",
+    "titleEn": "Kuku Lubia Sabz",
+    "description": "کوکوی رژیمی و رنگی با لوبیا سبز، هویج و تخم‌مرغ",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "لوبیا سبز", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "هویج", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "لوبیا سبز و هویج ریزشده را تفت داده تا نرم شوند.", "durationSeconds": 480},
+      {"instruction": "با تخم‌مرغ هم‌زده مخلوط کرده و در تابه بپزید.", "durationSeconds": 720}
+    ]
+  },
+  {
+    "title": "کوکو کدو سبز",
+    "titleEn": "Kuku Kadoo Sabz",
+    "description": "کوکوی سبک و تابستانی با کدو سبز رنده‌شده و شوید",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["گیاهی", "رژیمی", "سریع"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "کدو سبز", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "آرد", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "کدو را رنده کرده، آبش را بگیرید و با تخم‌مرغ، شوید و آرد مخلوط کنید.", "durationSeconds": 300},
+      {"instruction": "دو طرف کوکو را با روغن کم سرخ کنید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "نرگسی اسفناج",
+    "titleEn": "Nargesi Esfenaj",
+    "description": "خوراک سریع و مقوی صبحانه و شام با اسفناج، پیاز داغ، سیر و تخم‌مرغ",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["گیاهی", "سریع", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "اسفناج", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "کره", "quantity": 20, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز و سیر را در کره تفت داده و اسفناج خردشده را بیفزایید تا آبش کشیده شود.", "durationSeconds": 480},
+      {"instruction": "تخم‌مرغ‌ها را روی اسفناج بشکنید و در تابه را بگذارید تا بپزد.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "کشک بادمجان مجلسی",
+    "titleEn": "Kashke Bademjan",
+    "description": "پیش‌غذا و غذای سنتی محبوب با بادمجان کبابی یا سرخ‌شده، کشک، نعناع داغ و گردو",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 35,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سنتی", "گیاهی", "پیش‌غذا"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 5, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کشک", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false},
+      {"name": "گردو", "quantity": 60, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "بادمجان‌ها را سرخ کرده و با گوشت‌کوب له کنید.", "durationSeconds": 600},
+      {"instruction": "پیاز داغ، سیر داغ، نعناع داغ و کشک رقیق‌شده را اضافه کرده و ۱۰ دقیقه بپزید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "حلیم بادمجان",
+    "titleEn": "Halim Bademjan",
+    "description": "غذای اصیل و کش‌دار با بادمجان، گوشت گردن، برنج یا عدس و کشک",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 120,
+    "difficulty": "HARD",
+    "servings": 5,
+    "tags": ["سنتی", "مجلسی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 5, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "عدس", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کشک", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 60, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گوشت و عدس را بپزید تا نرم و له شوند.", "durationSeconds": 3600},
+      {"instruction": "بادمجان سرخ‌شده و کشک را اضافه کرده و کاملاً بکوبید تا کش‌دار شود.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "دلمه برگ مو",
+    "titleEn": "Dolmeh Barg Mo",
+    "description": "دلمه خوش‌عطر با برگ مو، برنج، لپه، گوشت چرخ‌کرده، سبزی معطر و چاشنی ملس",
+    "prepTimeMinutes": 45,
+    "cookTimeMinutes": 75,
+    "difficulty": "HARD",
+    "servings": 5,
+    "tags": ["سنتی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برگ مو", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 1.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 250, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "برنج و لپه نیم‌پز، گوشت تفت‌داده و سبزی دلمه را مخلوط کنید.", "durationSeconds": 900},
+      {"instruction": "داخل برگ مو بپیچید، در قابلمه بچینید و با چاشنی سرکه و شیره بپزید.", "durationSeconds": 3600}
+    ]
+  },
+  {
+    "title": "آش رشته سنتی",
+    "titleEn": "Ash Reshteh",
+    "description": "آش پرملات و اصیل ایرانی با حبوبات، سبزی آش، رشته آشی، کشک و پیاز داغ",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 120,
+    "difficulty": "MEDIUM",
+    "servings": 6,
+    "tags": ["آش و سوپ", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "رشته آشی", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی آش", "quantity": 600, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نخود", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لوبیا قرمز", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "عدس", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کشک", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "نخود و لوبیا خیس‌خورده را بپزید، سپس عدس و سبزی آش را اضافه کنید.", "durationSeconds": 3600},
+      {"instruction": "رشته آشی را افزوده و ۲۵ دقیقه با حرارت ملایم هم بزنید تا جا بیفتد.", "durationSeconds": 1500},
+      {"instruction": "با کشک، پیاز داغ، سیر داغ و نعناع داغ تزیین کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "آش دوغ اردبیل",
+    "titleEn": "Ash Doogh",
+    "description": "آش خنک و معطر اردبیلی با دوغ ترش، نخود، برنج، سبزی و کوفته‌قلقلی یا سیر",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 60,
+    "difficulty": "MEDIUM",
+    "servings": 5,
+    "tags": ["آش و سوپ", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "دوغ", "quantity": 1.5, "unit": "l", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "نخود", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی آش", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "دوغ، تخم‌مرغ و برنج را روی حرارت مداوم هم بزنید تا به جوش بیاید و نبرد.", "durationSeconds": 900},
+      {"instruction": "نخود پخته و سبزی خردشده را اضافه کرده و ۳۰ دقیقه بپزید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "آش جو سنتی",
+    "titleEn": "Ash Jow",
+    "description": "آش مقوی و لعاب‌دار با جو پوست‌کنده، حبوبات، سبزی و کشک",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 110,
+    "difficulty": "MEDIUM",
+    "servings": 5,
+    "tags": ["آش و سوپ", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "جو", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "عدس", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نخود", "quantity": 100, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "سبزی آش", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کشک", "quantity": 150, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "جو خیس‌خورده را با نخود بپزید تا کاملاً لعاب بیندازد.", "durationSeconds": 3600},
+      {"instruction": "عدس، سبزی آش و پیاز داغ را افزوده تا آش جا بیفتد.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "آش شله‌قلمکار",
+    "titleEn": "Ash Sholeh Ghalamkar",
+    "description": "آش بسیار مقوی و مجلسی با گوشت ریش‌شده، برنج، حبوبات کامل و سبزی",
+    "prepTimeMinutes": 35,
+    "cookTimeMinutes": 180,
+    "difficulty": "HARD",
+    "servings": 6,
+    "tags": ["آش و سوپ", "سنتی", "مجلسی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "عدس", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لوبیا قرمز", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی آش", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "حبوبات و گوشت را بپزید تا کاملاً نرم شوند، سپس گوشت را ریش‌ریش کنید.", "durationSeconds": 5400},
+      {"instruction": "برنج، سبزی و ادویه را افزوده و با هم‌زدن مداوم بپزید تا کش‌دار شود.", "durationSeconds": 3600}
+    ]
+  },
+  {
+    "title": "آش ماست شیرازی",
+    "titleEn": "Ash Mast",
+    "description": "آش لطیف و دلچسب با برنج، لپه، سبزی و ماست چکیده",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 60,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["آش و سوپ", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 80, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "ماست", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی آش", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "برنج و لپه را بپزید و سبزی را در اواخر پخت اضافه کنید.", "durationSeconds": 2400},
+      {"instruction": "پس از ولرم شدن آش، ماست و نعناع داغ را مخلوط کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "آش انار",
+    "titleEn": "Ash Anar",
+    "description": "آش ملس پاییزی با آب انار، رب انار، لپه، برنج و کوفته‌قلقلی",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 75,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["آش و سوپ", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "رب انار", "quantity": 3, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "انار", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "لپه", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "سبزی آش", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 200, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "لپه و برنج را بپزید، سپس سبزی و قلقلی‌ها را اضافه کنید.", "durationSeconds": 2400},
+      {"instruction": "رب انار و دانه انار را افزوده تا آش ملس و جاافتاده شود.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "اشکنه پیاز و تخم‌مرغ",
+    "titleEn": "Eshkeneh",
+    "description": "غذای سنتی بسیار سریع و ارزان با پیاز داغ، شنبلیله خشک، سیب‌زمینی و تخم‌مرغ",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "آرد", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "شنبلیله خشک", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز فراوان را سرخ کرده، آرد و زردچوبه و شنبلیله را تفت دهید و آب جوش بریزید.", "durationSeconds": 600},
+      {"instruction": "سیب‌زمینی نگینی را بپزید و در ۵ دقیقه آخر تخم‌مرغ‌ها را داخل آن بشکنید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "اشکنه کشک (کله‌جوش)",
+    "titleEn": "Kaleh Joosh",
+    "description": "غذای سنتی ۱۰ دقیقه‌ای با کشک، گردو، پیاز داغ و نعناع",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "کشک", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 60, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "پیاز خردشده را با زردچوبه و نعناع تفت دهید و گردو را بیفزایید.", "durationSeconds": 360},
+      {"instruction": "کشک رقیق‌شده با آب را اضافه کرده و تا اولین جوش هم بزنید.", "durationSeconds": 420}
+    ]
+  },
+  {
+    "title": "سوپ جو قرمز مجلسی",
+    "titleEn": "Red Barley Soup",
+    "description": "سوپ خوش‌طعم مهمانی با جو پرک، هویج، جعفری، عصاره مرغ و رب گوجه",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["آش و سوپ", "سریع"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "جو", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 250, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "هویج", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "آبلیمو", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مرغ، پیاز، هویج رنده‌شده و جو پرک را با آب بپزید.", "durationSeconds": 1800},
+      {"instruction": "رب گوجه تفت‌داده، جعفری و آبلیمو را در ۱۰ دقیقه پایانی بیفزایید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "سوپ جو سفید با شیر و خامه",
+    "titleEn": "Creamy Barley Soup",
+    "description": "سوپ سفید و لطیف با جو، شیر، قارچ، هویج و سینه مرغ",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["آش و سوپ", "مجلسی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "جو", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شیر", "quantity": 2, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 250, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "قارچ", "quantity": 200, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "هویج", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 30, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "جو، مرغ و هویج را بپزید و مرغ را ریش‌ریش کنید.", "durationSeconds": 1800},
+      {"instruction": "قارچ تفت‌داده با کره و شیر گرم را اضافه کرده تا غلیظ شود.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "سوپ ورمیشل و سبزیجات",
+    "titleEn": "Vermicelli Soup",
+    "description": "سوپ سبک و سریع مناسب روزهای سرد با ورمیشل، هویج و جعفری",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["آش و سوپ", "سریع", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "ورمیشل", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "هویج", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "هویج و سیب‌زمینی نگینی را با رب گوجه بپزید.", "durationSeconds": 900},
+      {"instruction": "ورمیشل و جعفری را افزوده و ۸ دقیقه بجوشانید.", "durationSeconds": 480}
+    ]
+  },
+  {
+    "title": "آبگوشت بزباش",
+    "titleEn": "Bozbash",
+    "description": "آبگوشت محلی با سبزی تره و جعفری، لوبیا سفید، لیمو عمانی و گوشت",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 150,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["آش و سوپ", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 450, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لوبیا سفید", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "لیمو عمانی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت، لوبیا سفید و پیاز را ۲ ساعت بپزید.", "durationSeconds": 5400},
+      {"instruction": "سبزی تفت‌داده، سیب‌زمینی و لیمو عمانی را افزوده تا جا بیفتد.", "durationSeconds": 2400}
+    ]
+  },
+  {
+    "title": "حلیم گندم خانگی",
+    "titleEn": "Halim Gandom",
+    "description": "حلیم مقوی صبحانه با گندم پوست‌کنده، گوشت بوقلمون یا گوسفندی، دارچین و کره",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 210,
+    "difficulty": "HARD",
+    "servings": 6,
+    "tags": ["صبحانه", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گندم", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "دارچین", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "شکر", "quantity": 3, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گندم خیس‌خورده را با آب بپزید تا کاملاً شکفته و لعاب‌دار شود.", "durationSeconds": 7200},
+      {"instruction": "گوشت پخته و ریش‌شده را اضافه کرده و بکوبید تا کش‌دار شود و با دارچین و کره سرو کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "املت گوجه‌فرنگی ایرانی",
+    "titleEn": "Persian Tomato Omelette",
+    "description": "صبحانه کلاسیک ایرانی با گوجه فرنگی تازه، تخم‌مرغ، کره و فلفل سیاه",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["صبحانه", "سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "گوجه فرنگی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 25, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گوجه فرنگی رنده‌شده را در تابه بپزید تا آبش کشیده شود، سپس کره اضافه کنید.", "durationSeconds": 480},
+      {"instruction": "تخم‌مرغ‌ها را بشکنید و به دلخواه هم بزنید یا درسته بپزید.", "durationSeconds": 240}
+    ]
+  },
+  {
+    "title": "املت رب قهوه‌خانه‌ای",
+    "titleEn": "Tomato Paste Omelette",
+    "description": "املت سریع و خوش‌رنگ با رب گوجه فرنگی، کره، پیاز و فلفل",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["صبحانه", "سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 25, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "رب گوجه را در کره و کمی آب تفت دهید تا خوش‌رنگ و غلیظ شود.", "durationSeconds": 240},
+      {"instruction": "تخم‌مرغ‌ها را اضافه کرده و هم بزنید تا ببندد.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "خاگینه خرما و گردو",
+    "titleEn": "Khagineh Khorma",
+    "description": "صبحانه و عصرانه مقوی با خرما، تخم‌مرغ، دارچین، زعفران و گردو",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["صبحانه", "سریع", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "خرما", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "کره", "quantity": 30, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "دارچین", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "خرمای هسته‌گرفته را در کره تفت دهید تا نرم شود.", "durationSeconds": 240},
+      {"instruction": "تخم‌مرغ هم‌زده با دارچین و گردو را روی خرما ریخته و بپزید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "عدسی مجلسی",
+    "titleEn": "Adasi",
+    "description": "عدسی گرم و لعاب‌دار صبحانه با پیاز داغ، سیب‌زمینی نگینی و گلپر",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["صبحانه", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "عدس", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "رب گوجه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "عدس را با آب، پیاز داغ و زردچوبه بپزید تا نرم و لعاب‌دار شود.", "durationSeconds": 2100},
+      {"instruction": "سیب‌زمینی نگینی و رب تفت‌داده را افزوده تا غلیظ شود و با گلپر و آبلیمو سرو کنید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "خوراک لوبیا چیتی",
+    "titleEn": "Khorak Lubia",
+    "description": "خوراک صبحانه و شام پرپروتئین با لوبیا چیتی، قارچ، رب گوجه و گلپر",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 90,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["صبحانه", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "لوبیا چیتی", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "قارچ", "quantity": 150, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "سیب‌زمینی", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "لوبیا چیتی خیس‌خورده را با پیاز بپزید تا کاملاً نرم شود.", "durationSeconds": 3600},
+      {"instruction": "رب گوجه تفت‌داده و قارچ را افزوده تا سس لعاب بیندازد.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "ماکارونی ایرانی با ته‌دیگ سیب‌زمینی",
+    "titleEn": "Persian Spaghetti",
+    "description": "ماکارونی دم‌کشیده با سس گوشت چرخ‌کرده، فلفل دلمه‌ای، رب گوجه و ته‌دیگ طلایی",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 50,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سنتی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "ماکارونی", "quantity": 1, "unit": "pack", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 3, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "فلفل دلمه‌ای", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز، گوشت، فلفل دلمه‌ای و رب گوجه را با آویشن و زردچوبه تفت دهید.", "durationSeconds": 600},
+      {"instruction": "ماکارونی را بجوشانید، آبکش کنید و کف قابلمه سیب‌زمینی چیده و ۳۰ دقیقه دم بگذارید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "سوسیس بندری تند",
+    "titleEn": "Bandari Sausage",
+    "description": "خوراک سریع و تند جنوب با پیاز فراوان، سوسیس، رب گوجه و فلفل",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "سوسیس", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز خلالی را سرخ کرده و سوسیس حلقه‌ای را اضافه کنید.", "durationSeconds": 480},
+      {"instruction": "رب گوجه، ادویه کاری و فلفل تند را تفت دهید و با نان سرو کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "شله‌زرد زعفرانی",
+    "titleEn": "Sholeh Zard",
+    "description": "دسر اصیل ایرانی با برنج نیم‌دانه، زعفران، گلاب، هل، خلال بادام و دارچین",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 90,
+    "difficulty": "MEDIUM",
+    "servings": 6,
+    "tags": ["دسر", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 2, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "بادام", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "برنج خیس‌خورده را با ۶ لیوان آب بپزید تا کاملاً باز و لعاب‌دار شود.", "durationSeconds": 2700},
+      {"instruction": "شکر، زعفران، کره، گلاب و خلال بادام را افزوده و با دم‌کنی جا بیندازید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "حلوا زعفرانی مجلسی",
+    "titleEn": "Saffron Halva",
+    "description": "حلوای لطیف و معطر با آرد گندم، شربت زعفران، هل و گلاب",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 35,
+    "difficulty": "MEDIUM",
+    "servings": 6,
+    "tags": ["دسر", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "آرد", "quantity": 2, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 1.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "روغن", "quantity": 0.75, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "شکر، آب، گلاب و زعفران را بجوشانید تا شربت آماده شود.", "durationSeconds": 420},
+      {"instruction": "آرد را الک کرده و ۲۰ دقیقه با حرارت ملایم تفت دهید، سپس روغن اضافه کرده و شربت را بریزید و گهواره کنید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "فرنی آرد برنج و گلاب",
+    "titleEn": "Ferni",
+    "description": "دسر و صبحانه سبک و نرم با شیر، آرد برنج، شکر و گلاب",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["دسر", "صبحانه", "سریع", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "شیر", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "آرد برنج", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 3, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "آرد برنج، شکر و شیر سرد را حل کرده و روی حرارت ملایم مداوم هم بزنید.", "durationSeconds": 900},
+      {"instruction": "وقتی غلیظ شد، گلاب را اضافه کرده و در ظرف بریزید.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "شیربرنج سنتی",
+    "titleEn": "Shir Berenj",
+    "description": "صبحانه و دسر آرام‌بخش ایرانی با برنج، شیر، گلاب و شیره یا عسل",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 50,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["دسر", "صبحانه", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شیر", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 3, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "کره", "quantity": 20, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "برنج را با آب بپزید تا کاملاً نرم و باز شود.", "durationSeconds": 1500},
+      {"instruction": "شیر را به تدریج اضافه کرده و با شعله ملایم هم بزنید تا غلیظ شود.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "کاچی سنتی زعفرانی",
+    "titleEn": "Kachi",
+    "description": "دسر گرم و مقوی با آرد، کره، زعفران، گلاب و نبات یا شکر",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["دسر", "سنتی", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "آرد", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 60, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 4, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "آرد را تفت داده و با کره مخلوط کنید تا عطرش بلند شود.", "durationSeconds": 600},
+      {"instruction": "شربت زعفران و گلاب را اضافه کرده و ۱۰ دقیقه بپزید تا روغن بیندازد.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "مسقطی زعفرانی شیرازی",
+    "titleEn": "Masghati",
+    "description": "دسر ژله‌ای اصیل شیراز با نشاسته، گلاب، زعفران، کره و پسته",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 40,
+    "difficulty": "MEDIUM",
+    "servings": 6,
+    "tags": ["دسر", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "نشاسته", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 1.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "نشاسته را در آب سرد حل کرده و همراه شکر روی شعله ملایم هم بزنید.", "durationSeconds": 1500},
+      {"instruction": "وقتی شفاف و سفت شد، کره، زعفران و گلاب را اضافه کنید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "ماست و خیار مجلسی",
+    "titleEn": "Mast o Khiar",
+    "description": "پیش‌غذای خنک و کلاسیک با ماست چکیده، خیار، نعناع، گل محمدی و گردو",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پیش‌غذا", "سریع", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "ماست", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "خیار", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": false},
+      {"name": "گردو", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "کشمش", "quantity": 30, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "خیارها را نگینی ریز خرد یا رنده کرده و با ماست و نعناع خشک مخلوط کنید.", "durationSeconds": 300},
+      {"instruction": "با گردو، کشمش و گل محمدی تزیین و خنک سرو کنید.", "durationSeconds": 120}
+    ]
+  },
+  {
+    "title": "سالاد شیرازی اصیل",
+    "titleEn": "Salad Shirazi",
+    "description": "سالاد تازه و ترد با خیار، گوجه فرنگی، پیاز، نعناع و آبغوره",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پیش‌غذا", "سریع", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "خیار", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "خیار، گوجه و پیاز را کاملاً نگینی و هم‌اندازه خرد کنید.", "durationSeconds": 480},
+      {"instruction": "با آبغوره یا آبلیمو، نعناع خشک، نمک و روغن زیتون مخلوط کنید.", "durationSeconds": 120}
+    ]
+  },
+  {
+    "title": "بورانی اسفناج و ماست",
+    "titleEn": "Borani Esfenaj",
+    "description": "پیش‌غذای رژیمی و خوشمزه با اسفناج بخارپز، ماست چکیده و سیر",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پیش‌غذا", "سریع", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "اسفناج", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "گردو", "quantity": 30, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "اسفناج را بدون آب در تابه بپزید تا نرم و خنک شود.", "durationSeconds": 480},
+      {"instruction": "با ماست چکیده، سیر رنده‌شده و نمک مخلوط کنید.", "durationSeconds": 120}
+    ]
+  },
+  {
+    "title": "بورانی بادمجان کبابی",
+    "titleEn": "Borani Bademjan",
+    "description": "پیش‌غذای دودی با بادمجان کبابی ساطوری، ماست و سیر",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پیش‌غذا", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "بادمجان‌ها را کبابی کرده و ساطوری و خنک کنید.", "durationSeconds": 720},
+      {"instruction": "با ماست و سیر مخلوط کرده و سرو نمایید.", "durationSeconds": 120}
+    ]
+  },
+  {
+    "title": "کوفته تبریزی",
+    "titleEn": "Koofteh Tabrizi",
+    "description": "کوفته بزرگ و اصیل تبریز با گوشت چرخ‌کرده، لپه، برنج، سبزی معطر، آلو و گردو",
+    "prepTimeMinutes": 45,
+    "cookTimeMinutes": 90,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["سنتی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": false},
+      {"name": "آلو بخارا", "quantity": 60, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "لپه و برنج نیم‌پز را با گوشت و سبزی کاملاً بکوبید و ورز دهید تا منسجم شود.", "durationSeconds": 900},
+      {"instruction": "داخل کوفته‌ها آلو و گردو گذاشته و در سس رب گوجه و زعفران ۵۰ دقیقه آرام بپزید.", "durationSeconds": 3000}
+    ]
+  },
+  {
+    "title": "یتیمچه بادمجان و کدو",
+    "titleEn": "Yatimcheh",
+    "description": "خوراک کاملاً گیاهی، سبک و خوش‌مزه با بادمجان، گوجه فرنگی، سیب‌زمینی و پیاز",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["گیاهی", "رژیمی", "سریع"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز و سیر و بادمجان نگینی را کمی تفت دهید.", "durationSeconds": 600},
+      {"instruction": "سیب‌زمینی و گوجه فرنگی خردشده را افزوده و با شعله ملایم بپزید تا جا بیفتد.", "durationSeconds": 1500}
+    ]
+  },
+  {
+    "title": "خوراک مرغ و سبزیجات تنوری",
+    "titleEn": "Roasted Chicken & Veggies",
+    "description": "مرغ رژیمی و خوش‌عطر با سیب‌زمینی، هویج، پیاز و آبلیمو زعفرانی",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 55,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["رژیمی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 700, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "هویج", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ و سبزیجات را با روغن زیتون، آبلیمو، زعفران و پاپریکا مزه‌دار کنید.", "durationSeconds": 300},
+      {"instruction": "در فر یا قابلمه دردار ۵۰ دقیقه بپزید تا طلایی شود.", "durationSeconds": 3000}
+    ]
+  },
+  {
+    "title": "خورشت قلیه ماهی جنوبی",
+    "titleEn": "Ghalieh Mahi",
+    "description": "خورشت تند و ترش اصیل جنوب با ماهی، گشنیز و شنبلیله، سیر و تمر هندی",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 60,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "ماهی", "quantity": 600, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تمر هندی", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 5, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "پیاز، سیر و سبزی قلیه (گشنیز و شنبلیله) را با فلفل تفت دهید.", "durationSeconds": 900},
+      {"instruction": "عصاره تمر هندی را افزوده و در ۲۰ دقیقه آخر ماهی را داخل خورشت قرار دهید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "خورشت قلیه میگو",
+    "titleEn": "Ghalieh Meygoo",
+    "description": "خورشت خوش‌عطر جنوبی با میگو تازه، گشنیز، سیر و تمر هندی",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 45,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "میگو", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تمر هندی", "quantity": 120, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "پیاز، سیر و سبزی را سرخ کرده و میگوها را ۵ دقیقه تفت دهید.", "durationSeconds": 600},
+      {"instruction": "عصاره تمر هندی را افزوده و ۲۰ دقیقه با شعله ملایم بپزید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "دوپیازه میگو بوشهری",
+    "titleEn": "Do Piazeh Meygoo",
+    "description": "خوراک سریع و تند بندری با میگو، پیاز فراوان، رب گوجه و ادویه",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "میگو", "quantity": 450, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز فراوان را طلایی کنید و سیر و زردچوبه و فلفل بیفزایید.", "durationSeconds": 600},
+      {"instruction": "میگو و رب گوجه را اضافه کرده و ۱۰ دقیقه بپزید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "دوپیازه آلو شیرازی",
+    "titleEn": "Do Piazeh Aloo",
+    "description": "خوراک بسیار سریع، ساده و اقتصادی شیراز با سیب‌زمینی، پیاز داغ و زردچوبه",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "سیب‌زمینی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "سیب‌زمینی‌ها را آب‌پز کرده، پوست بگیرید و خرد یا نیم‌کوب کنید.", "durationSeconds": 900},
+      {"instruction": "پیاز فراوان را سرخ کرده، زردچوبه و رب اضافه کنید و با سیب‌زمینی تفت دهید.", "durationSeconds": 480}
+    ]
+  },
+  {
+    "title": "کوکو اشبل (خاویار ماهی)",
+    "titleEn": "Kuku Ashbal",
+    "description": "خوراک ویژه شمال با اشبل ماهی، گردو، سبزی معطر و تخم‌مرغ",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "difficulty": "MEDIUM",
+    "servings": 3,
+    "tags": ["سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "تخم‌مرغ", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سبزی کوکو", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "سیر", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مواد را با هم مخلوط کرده و هم بزنید.", "durationSeconds": 240},
+      {"instruction": "در تابه دو طرف آن را سرخ کنید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "واویشکا گوشت چرخ‌کرده گیلانی",
+    "titleEn": "Vavishka",
+    "description": "خوراک فوری شمالی با گوشت چرخ‌کرده، پیاز، گوجه فرنگی، سیب‌زمینی و تخم‌مرغ",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز و گوشت را تفت دهید و گوجه‌فرنگی خردشده و رب اضافه کنید.", "durationSeconds": 600},
+      {"instruction": "با سیب‌زمینی سرخ‌کرده و تخم‌مرغ روی آن سرو کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "ترش‌تره گیلانی",
+    "titleEn": "Torsh Tareh",
+    "description": "خورشت گیاهی سرشار از سبزی، سیر، برنج نیم‌دانه، تخم‌مرغ و آبغوره",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 45,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "سبزی خورشتی", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 3, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "سبزی ساطوری را با برنج نیم‌دانه و آب بپزید تا غلیظ شود.", "durationSeconds": 1800},
+      {"instruction": "سیر داغ، آبلیمو یا آبغوره و تخم‌مرغ هم‌زده را اضافه کنید.", "durationSeconds": 420}
+    ]
+  },
+  {
+    "title": "اناربیج گیلانی",
+    "titleEn": "Anarbij",
+    "description": "خورشت مجلسی شمال شبیه فسنجان با سبزی معطر محلی، گردو، رب انار و کوفته‌قلقلی",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 120,
+    "difficulty": "HARD",
+    "servings": 4,
+    "tags": ["خورشت", "مجلسی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گردو", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "رب انار", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گردو آسیاب‌شده و سبزی تفت‌داده را با آب بپزید تا روغن بیندازد.", "durationSeconds": 3600},
+      {"instruction": "کوفته‌قلقلی‌ها و رب انار را اضافه کرده و بپزید تا جا بیفتد.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "سیرابیج گیلانی",
+    "titleEn": "Sirabij",
+    "description": "خوراک فوری ۱۰ دقیقه‌ای با برگ سیر تازه، زردچوبه و تخم‌مرغ",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 10,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["سریع", "گیاهی", "صبحانه"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "سیر", "quantity": 6, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زردچوبه", "quantity": 1, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 25, "unit": "g", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "برگ سیر یا سیر خردشده را با زردچوبه در کره تفت دهید.", "durationSeconds": 240},
+      {"instruction": "تخم‌مرغ‌ها را اضافه کرده و هم بزنید تا بپزد.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "خورشت بادمجان غوره",
+    "titleEn": "Ghooreh Bademjan",
+    "description": "خورشت ترش تابستانی با بادمجان، غوره تازه، گوجه فرنگی و مرغ یا گوشت",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 75,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ را با پیاز و رب گوجه بپزید.", "durationSeconds": 2100},
+      {"instruction": "بادمجان‌های سرخ‌شده و گوجه را بچینید تا جا بیفتد.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "دلمه فلفل دلمه‌ای",
+    "titleEn": "Stuffed Bell Peppers",
+    "description": "فلفل دلمه‌ای‌های رنگی پرشده با برنج، گوشت چرخ‌کرده، لپه و سس گوجه",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 55,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["مجلسی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "فلفل دلمه‌ای", "quantity": 5, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 80, "unit": "g", "isEssential": false, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 100, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مایه گوشت، برنج و لپه نیم‌پز را با سبزی معطر مخلوط کرده و داخل فلفل‌ها بریزید.", "durationSeconds": 600},
+      {"instruction": "در سس رب گوجه و آبلیمو ۴۵ دقیقه بپزید.", "durationSeconds": 2700}
+    ]
+  },
+  {
+    "title": "دلمه بادمجان و گوجه",
+    "titleEn": "Stuffed Eggplant & Tomato",
+    "description": "دلمه مجلسی بادمجان و گوجه با عطر نعناع و جعفری",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 55,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["سنتی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "بادمجان‌ها را سرخ و شکم آن‌ها را خالی کرده با مایه دلمه پر کنید.", "durationSeconds": 900},
+      {"instruction": "در قابلمه با سس رب گوجه و آب بپزید.", "durationSeconds": 2400}
+    ]
+  },
+  {
+    "title": "ته‌چین اسفناج و گوشت",
+    "titleEn": "Spinach Tahchin",
+    "description": "ته‌چین مقوی با برنج زعفرانی، اسفناج تفت‌داده، ماست و گوشت",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 70,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "اسفناج", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1.5, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گوشت پخته را با اسفناج تفت‌داده لایه میانی قرار دهید.", "durationSeconds": 1800},
+      {"instruction": "برنج مخلوط با ماست و زعفران را زیر و روی آن ریخته و دم کنید.", "durationSeconds": 3000}
+    ]
+  },
+  {
+    "title": "نخودپلو با مرغ",
+    "titleEn": "Nokhod Polo",
+    "description": "پلو خوش‌طعم با نخود فرنگی، شوید، مرغ ریش‌شده و زعفران",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 55,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "نخود فرنگی", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 100, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مرغ پخته را با نخود فرنگی و پیاز تفت دهید.", "durationSeconds": 900},
+      {"instruction": "با برنج و شوید و زعفران دم بیندازید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "کوفته برنجی",
+    "titleEn": "Koofteh Berenji",
+    "description": "کوفته لطیف خانگی با برنج، گوشت چرخ‌کرده و سبزی معطر در سس گوجه",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 55,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "برنج نیم‌پز را با گوشت و سبزی ورز داده و گلوله‌های متوسط بسازید.", "durationSeconds": 600},
+      {"instruction": "در سس رب گوجه و پیاز داغ ۴۰ دقیقه آرام بپزید.", "durationSeconds": 2400}
+    ]
+  },
+  {
+    "title": "کوفته گشنیز (مجلسی)",
+    "titleEn": "Coriander Meatballs",
+    "description": "کوفته‌قلقلی معطر در سس گشنیز، سیر و رب انار",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سریع", "مجلسی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب انار", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "گوشت و پیاز رنده‌شده را قلقلی و سرخ کنید.", "durationSeconds": 480},
+      {"instruction": "در سس سبزی تفت‌داده و رب انار ۲۰ دقیقه بپزید.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "خوراک قارچ و اسفناج رژیمی",
+    "titleEn": "Mushroom Spinach Skillet",
+    "description": "شام رژیمی کم‌کالری و سریع با قارچ، اسفناج و سیر",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["رژیمی", "سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "قارچ", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "اسفناج", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "قارچ را با سیر و حرارت بالا تفت دهید تا آب نیندازد.", "durationSeconds": 300},
+      {"instruction": "اسفناج و آبلیمو را اضافه کرده و ۳ دقیقه تفت دهید.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "خوراک سینه مرغ گریل و سبزیجات",
+    "titleEn": "Grilled Chicken Breast",
+    "description": "وعده ورزشی و رژیمی با سینه مرغ مزه‌دار شده، فلفل دلمه‌ای و کدو",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["رژیمی", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "فلفل دلمه‌ای", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "کدو سبز", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "سینه مرغ ورقه‌ای را با آبلیمو، زعفران و سیر مزه‌دار کنید.", "durationSeconds": 300},
+      {"instruction": "در تابه چدنی هر طرف را ۵ دقیقه گریل کنید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "خوراک کدو و بادمجان با ماست",
+    "titleEn": "Roasted Zucchini & Eggplant",
+    "description": "خوراک مدیترانه‌ای-ایرانی سبک با کدو و بادمجان کبابی و سس ماست و سیر",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["رژیمی", "گیاهی", "سریع"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "کدو سبز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "بادمجان", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "کدو و بادمجان حلقه‌ای را با روغن کم گریل کنید.", "durationSeconds": 720},
+      {"instruction": "با ماست و سیر و نعناع خشک سرو نمایید.", "durationSeconds": 120}
+    ]
+  },
+  {
+    "title": "نیمرو با کره، زعفران و گوجه",
+    "titleEn": "Saffron Fried Eggs",
+    "description": "صبحانه ۵ دقیقه‌ای با عطر زعفران و کره",
+    "prepTimeMinutes": 3,
+    "cookTimeMinutes": 6,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["صبحانه", "سریع", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 20, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "کره را در تابه ذوب کرده و تخم‌مرغ‌ها را بشکنید.", "durationSeconds": 180},
+      {"instruction": "زعفران دم‌کرده، نمک و فلفل سیاه روی آن بریزید تا ببندد.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "پنیر برشته گیلانی",
+    "titleEn": "Panir Bereshteh",
+    "description": "صبحانه خوش‌طعم شمال با پنیر لیقوان یا سفید، کره، شوید خشک، سیر و تخم‌مرغ",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["صبحانه", "سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "پنیر", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 25, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "سیر", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پنیر خردشده را با کره و سیر و شوید تفت دهید تا نرم شود.", "durationSeconds": 240},
+      {"instruction": "تخم‌مرغ را اضافه کرده و هم بزنید تا آماده شود.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "لقمه نان، پنیر، گردو و سبزی",
+    "titleEn": "Sabzi Khordan & Cheese",
+    "description": "صبحانه و عصرانه سالم ایرانی با پنیر تازه، مغز گردو و سبزی خوردن",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 0,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["صبحانه", "سریع", "گیاهی", "رژیمی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "پنیر", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 50, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خوردن", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "سبزی خوردن را شسته و همراه برش‌های پنیر و مغز گردو و نان تازه سرو کنید.", "durationSeconds": 120}
+    ]
+  },
+  {
+    "title": "ته‌دیگ سیب‌زمینی کنجدی",
+    "titleEn": "Sesame Potato Tahdig",
+    "description": "پلو با ته‌دیگ ترد و مجلسی سیب‌زمینی، زعفران و کنجد",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "روغن", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "حلقه‌های سیب‌زمینی را کف قابلمه روغن‌دار با زعفران بچینید.", "durationSeconds": 180},
+      {"instruction": "برنج آبکش‌شده را روی آن ریخته و ۴۰ دقیقه دم بگذارید.", "durationSeconds": 2400}
+    ]
+  },
+  {
+    "title": "چلومرغ زعفرانی مجلسی",
+    "titleEn": "Chelo Morgh",
+    "description": "مرغ پخته‌شده در سس پیاز، هویج، فلفل دلمه و زعفران فراوان همراه چلو",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 65,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 800, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1.5, "unit": "spoon", "isEssential": false, "isOptional": false},
+      {"name": "فلفل دلمه‌ای", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مرغ را سرخ کرده و با پیاز، هویج، فلفل دلمه، رب و زعفران بپزید.", "durationSeconds": 2700},
+      {"instruction": "برنج را دم کرده و همراه مرغ سرو کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "چلوگوشت مجلسی",
+    "titleEn": "Chelo Goosht",
+    "description": "گوشت گوسفندی نرم و لعاب‌دار با عطر زعفران، چوب دارچین و هل همراه چلو",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 150,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 700, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 4, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "دارچین", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز فراوان، گوشت و چوب دارچین را با حرارت ملایم ۲.۵ ساعت بپزید.", "durationSeconds": 7200},
+      {"instruction": "در ۳۰ دقیقه آخر زعفران دم‌کرده اضافه کرده و با چلو سرو کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "گوشت و لوبیا (خوراک ساده)",
+    "titleEn": "Beef & Bean Skillet",
+    "description": "خوراک ساده و سریع با گوشت چرخ‌کرده یا تکه‌ای، لوبیا قرمز و رب گوجه",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "لوبیا قرمز", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت و پیاز را تفت دهید و با لوبیا قرمز پخته‌شده و رب مخلوط کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "گمج‌کباب گیلانی",
+    "titleEn": "Gamaj Kabab",
+    "description": "خوراک آرام‌پز شمال در ظرف سفالی با گوشت، گردو، رب انار و سبزی معطر",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 110,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 450, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 120, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "رب انار", "quantity": 3, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت را با پیاز تفت داده و گردو آسیاب‌شده و سبزی را اضافه کنید.", "durationSeconds": 900},
+      {"instruction": "با رب انار ۹۰ دقیقه با حرارت ملایم بپزید.", "durationSeconds": 5400}
+    ]
+  },
+  {
+    "title": "خورشت ماش و کدو",
+    "titleEn": "Mung Bean & Squash Stew",
+    "description": "خورشت گیاهی و سبک با ماش، کدو حلوایی یا سبز و نعناع داغ",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["خورشت", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "ماش", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کدو سبز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1.5, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "ماش را با پیاز داغ و رب بپزید تا نرم شود.", "durationSeconds": 1500},
+      {"instruction": "کدوهای تفت‌داده را در ۱۵ دقیقه پایانی اضافه کنید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "فالوده شیرازی خانگی",
+    "titleEn": "Faloodeh Shirazi",
+    "description": "دسر خنک و تابستانی شیراز با رشته نشاسته، شربت گلاب و آبلیمو تازه",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["دسر", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "نشاسته", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 3, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "شکر، آب و گلاب را بجوشانید و پس از خنک شدن در فریزر نیم‌بند کنید.", "durationSeconds": 420},
+      {"instruction": "رشته‌های فالوده را با شربت یخ‌زده و آبلیمو تازه سرو کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "بستنی سنتی زعفرانی",
+    "titleEn": "Bastani Sonnati",
+    "description": "بستنی اصیل ایرانی با شیر، خامه، ثعلب، زعفران، گلاب و خلال پسته",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 15,
+    "difficulty": "HARD",
+    "servings": 5,
+    "tags": ["دسر", "سنتی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "شیر", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پسته", "quantity": 50, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "شیر، شکر و زعفران و گلاب را مخلوط کرده و خنک کنید.", "durationSeconds": 420},
+      {"instruction": "در فریزر قرار دهید و هر ۴۵ دقیقه هم بزنید تا کش‌دار و یکنواخت شود.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "شربت سکنجبین و خیار",
+    "titleEn": "Sekanjebin Mint Drink",
+    "description": "نوشیدنی سنتی خنک تابستان با نعناع تازه، سرکه، شکر و خیار رنده‌شده",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 6,
+    "tags": ["دسر", "سریع", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "شکر", "quantity": 2, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 50, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "خیار", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "سرکه", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "شکر و آب و نعناع را ۱۵ دقیقه بجوشانید و سرکه را اضافه کنید تا قوام بیاید.", "durationSeconds": 900},
+      {"instruction": "با آب خنک و خیار رنده‌شده سرو کنید.", "durationSeconds": 120}
+    ]
+  },
+  {
+    "title": "شربت زعفران و تخم شربتی",
+    "titleEn": "Saffron Chia Drink",
+    "description": "شربت مجلسی خنک و آرام‌بخش با زعفران، گلاب، آبلیمو و تخم شربتی",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 5,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["دسر", "سریع", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "شکر", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "گلاب", "quantity": 3, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "زعفران دم‌کرده، شکر، گلاب و آب سرد را مخلوط کرده و با یخ سرو کنید.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "دوغ سنتی نعنایی با گل محمدی",
+    "titleEn": "Persian Mint Doogh",
+    "description": "نوشیدنی خنک همراه غذا با ماست چکیده، نعناع، پونه و گلبرگ گل محمدی",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 0,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سریع", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "ماست", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 1, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "نمک", "quantity": 0.5, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "ماست و نمک را خوب بزنید و آب سرد و نعناع خشک را اضافه کنید.", "durationSeconds": 120}
+    ]
+  },
+  {
+    "title": "چای زعفران و هل و دارچین",
+    "titleEn": "Persian Spiced Tea",
+    "description": "چای دم‌کشیده ایرانی با عطر هل سبز، چوب دارچین و زعفران",
+    "prepTimeMinutes": 3,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["سریع", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "چای", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "دارچین", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "چای خشک، هل و دارچین را با آب جوش در قوری ریخته و ۱۵ دقیقه روی سماور یا کتری دم کنید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "رنگینک خرما و گردو",
+    "titleEn": "Ranginak",
+    "description": "دسر جنوبی مقوی با خرما، گردو، آرد تفت‌داده، کره و دارچین",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 6,
+    "tags": ["دسر", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "خرما", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گردو", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "آرد", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 80, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "دارچین", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "هسته خرماها را درآورده و داخل آن‌ها مغز گردو بگذارید و در ظرف بچینید.", "durationSeconds": 420},
+      {"instruction": "آرد را در کره و روغن تفت دهید تا طلایی شود، دارچین بزنید و روی خرماها بریزید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "سمنو خانگی (خلاصه سریع)",
+    "titleEn": "Samanu",
+    "description": "دسر سنتی نوروزی مقوی از جوانه گندم و آرد کامل",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 180,
+    "difficulty": "HARD",
+    "servings": 8,
+    "tags": ["دسر", "گیاهی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "گندم", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "آرد", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "بادام", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "عصاره جوانه گندم را گرفته و با آرد مخلوط کنید.", "durationSeconds": 900},
+      {"instruction": "روی شعله ملایم هم بزنید و سپس دم بیندازید تا شیرین و کاراملی شود.", "durationSeconds": 5400}
+    ]
+  },
+  {
+    "title": "ته‌چین بادمجان و گوشت",
+    "titleEn": "Eggplant Tahchin",
+    "description": "ته‌چین مجلسی با لایه‌های بادمجان سرخ‌شده و گوشت پخته‌شده",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 70,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["پلو", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "بادمجان", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوشت قرمز", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "بادمجان‌ها را سرخ کرده و گوشت پخته را کنار بگذارید.", "durationSeconds": 1800},
+      {"instruction": "برنج زعفرانی با ماست و تخم‌مرغ را لایه‌لایه با گوشت و بادمجان دم کنید.", "durationSeconds": 3000}
+    ]
+  },
+  {
+    "title": "پلو یونانی ایرانیزه (با پنیر و سبزی)",
+    "titleEn": "Herb & Feta Rice",
+    "description": "پلو سریع و متفاوت با سبزی معطر، ذرت یا نخودفرنگی و پنیر",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["پلو", "گیاهی", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 2.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پنیر", "quantity": 120, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 30, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "برنج را با شوید و کره به صورت کته بپزید.", "durationSeconds": 1800},
+      {"instruction": "در زمان سرو با پنیر خردشده و گردو مخلوط کنید.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "خوراک قارچ و ذرت با سس گوجه",
+    "titleEn": "Mushroom & Corn Tomato Skillet",
+    "description": "خوراک فوری گیاهی مناسب شام سبک و ساندویچ",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "قارچ", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "فلفل دلمه‌ای", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "پیاز، فلفل دلمه‌ای و قارچ را با حرارت بالا تفت دهید.", "durationSeconds": 480},
+      {"instruction": "رب گوجه و آویشن اضافه کرده و ۵ دقیقه بپزید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "پیتزای تابه ای خانگی",
+    "titleEn": "Skillet Pizza",
+    "description": "پیتزای سریع بدون نیاز به فر روی اجاق گاز با قارچ، فلفل دلمه و پنیر",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "آرد", "quantity": 2, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "پنیر", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "قارچ", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "فلفل دلمه‌ای", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "خمیر ساده را با آرد، ماست و بیکینگ‌پودر آماده کرده و کف تابه پهن کنید.", "durationSeconds": 420},
+      {"instruction": "سس گوجه، قارچ، فلفل و پنیر را روی آن بریزید و با در بسته ۱۵ دقیقه بپزید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "اسنک مرغ و قارچ",
+    "titleEn": "Chicken Mushroom Melt",
+    "description": "ساندویچ گرم و سریع با فیله مرغ، قارچ، پیاز و پنیر",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["سریع"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "قارچ", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پنیر", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ نگینی و قارچ را با پیاز و ادویه تفت دهید.", "durationSeconds": 600},
+      {"instruction": "با پنیر در نان تست یا ساندویچ‌ساز برشته کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "خورشت آلو بخارا و مرغ",
+    "titleEn": "Chicken Prune Stew",
+    "description": "خورشت ملس سریع و مجلسی با ران مرغ، آلو بخارا، پیاز داغ و زعفران",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 60,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "مجلسی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 700, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "آلو بخارا", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true},
+      {"name": "زعفران", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مرغ را با پیاز و زردچوبه تفت داده و ۳۰ دقیقه بپزید.", "durationSeconds": 1800},
+      {"instruction": "آلو خیس‌خورده و زعفران را افزوده تا سس غلیظ و ملس شود.", "durationSeconds": 1200}
+    ]
+  },
+  {
+    "title": "گوجه بادمجان سرخ‌کرده (واویشکا گیاهی)",
+    "titleEn": "Fried Eggplant & Tomato",
+    "description": "غذای ساده و سریع خانگی با بادمجان، گوجه فرنگی، سیر و نعناع",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 25,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "بادمجان", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "گوجه فرنگی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "بادمجان حلقه‌ای را سرخ کنید.", "durationSeconds": 600},
+      {"instruction": "گوجه حلقه‌ای و سیر را روی آن چیده و ۱۰ دقیقه بپزید تا آب گوجه جمع شود.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "سیب‌زمینی تنوری با سیر و رزماری",
+    "titleEn": "Garlic Herb Roasted Potatoes",
+    "description": "پیش‌غذا یا شام ساده و ترد با سیب‌زمینی، سیر و روغن زیتون",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 35,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی", "رژیمی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "سیب‌زمینی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "روغن زیتون", "quantity": 3, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "سیب‌زمینی خلالی درشت را با روغن زیتون، سیر و پاپریکا مخلوط کنید.", "durationSeconds": 180},
+      {"instruction": "در فر یا تابه گریل برشته کنید تا طلایی و ترد شود.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "پلو ماش و شوید",
+    "titleEn": "Dill & Mung Bean Rice",
+    "description": "پلو گیاهی خوش‌عطر با ماش، شوید تازه و پیاز داغ",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "گیاهی", "رژیمی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "ماش", "quantity": 1, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "ماش نیم‌پز را با برنج و شوید مخلوط کرده و دم بگذارید.", "durationSeconds": 1800},
+      {"instruction": "با پیاز داغ فراوان سرو کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "کله‌پاچه خانگی (نسخه کامل)",
+    "titleEn": "Kaleh Pacheh",
+    "description": "صبحانه سنتی و مقوی ایرانی پخته‌شده با پیاز، سیر، زردچوبه و دارچین",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 300,
+    "difficulty": "HARD",
+    "servings": 6,
+    "tags": ["صبحانه", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت قرمز", "quantity": 1200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "زردچوبه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "دارچین", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "تمام اجزا را شسته و با پیاز، سیر و ادویه روی شعله بسیار ملایم بپزید تا کاملاً نرم و لعاب‌دار شود.", "durationSeconds": 7200}
+    ]
+  },
+  {
+    "title": "آش گوجه‌فرنگی",
+    "titleEn": "Tomato Ash",
+    "description": "آش خوش‌رنگ و ملس تبریزی با گوجه‌فرنگی تازه، برنج، لپه، سبزی و پیاز داغ",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 60,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["آش و سوپ", "گیاهی", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "گوجه فرنگی", "quantity": 5, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی آش", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "لپه و برنج را بپزید، سپس پوره گوجه فرنگی و سبزی را اضافه کنید.", "durationSeconds": 2400},
+      {"instruction": "با نعناع داغ و آبغوره سرو نمایید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "خورشت ترش واش گیلانی",
+    "titleEn": "Torsh Vash",
+    "description": "خورشت معطر شمال با مرغ، سبزی ترش واش یا جعفری و گشنیز، بادمجان و رب انار",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 75,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 600, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سبزی خورشتی", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "بادمجان", "quantity": 2, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "رب انار", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ را سرخ کرده و با سبزی تفت‌داده و رب انار بپزید.", "durationSeconds": 2700},
+      {"instruction": "بادمجان سرخ‌شده را روی خورشت بچینید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "خورشت کنگر و ماست (سبک شیرازی)",
+    "titleEn": "Artichoke & Mint Stew",
+    "description": "خورشت بهاری خوش‌طعم با کنگر، نعناع و جعفری",
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 60,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["خورشت", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "کنگر", "quantity": 450, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "نعناع", "quantity": 80, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 120, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "کنگر پاک‌شده و سبزی را با پیاز تفت دهید و با آب کم بپزید.", "durationSeconds": 2400}
+    ]
+  },
+  {
+    "title": "آش سماق",
+    "titleEn": "Ash Somagh",
+    "description": "آش ترش و خوش‌رنگ با عصاره سماق قرمز، لپه، برنج و کوفته‌قلقلی",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 65,
+    "difficulty": "MEDIUM",
+    "servings": 4,
+    "tags": ["آش و سوپ", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "سماق", "quantity": 4, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "لپه", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "برنج", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "سبزی آش", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 200, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "لپه و برنج و سبزی را بپزید و عصاره صاف‌شده سماق را در ۱۵ دقیقه پایانی اضافه کنید.", "durationSeconds": 2400}
+    ]
+  },
+  {
+    "title": "کوکو ماکارونی",
+    "titleEn": "Pasta Kuku",
+    "description": "کوکوی جذاب و سریع با ماکارونی، تخم‌مرغ، پنیر و فلفل دلمه‌ای",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["سریع", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "ماکارونی", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "فلفل دلمه‌ای", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "پنیر", "quantity": 80, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "ماکارونی آبکش‌شده را با تخم‌مرغ هم‌زده، فلفل دلمه و ادویه مخلوط کنید.", "durationSeconds": 300},
+      {"instruction": "در تابه دو طرف آن را سرخ کنید.", "durationSeconds": 720}
+    ]
+  },
+  {
+    "title": "ته‌دیگ ماست و زعفران (ته‌چین ساده)",
+    "titleEn": "Crispy Saffron Yogurt Tahdig",
+    "description": "پلوی مجلسی با ته‌دیگ طلایی و کلفت ماست و زعفران",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 50,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "گیاهی", "مجلسی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "مقداری از برنج آبکش‌شده را با ماست، زعفران و زرده تخم‌مرغ مخلوط کرده کف قابلمه پهن کنید.", "durationSeconds": 240},
+      {"instruction": "بقیه برنج را روی آن بریزید و ۴۵ دقیقه دم کنید.", "durationSeconds": 2700}
+    ]
+  },
+  {
+    "title": "سوپ عدس قرمز و هویج",
+    "titleEn": "Red Lentil Soup",
+    "description": "سوپ رژیمی سریع و لعاب‌دار با دال عدس، هویج، سیب‌زمینی و لیموترش",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 30,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["آش و سوپ", "سریع", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "عدس", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "هویج", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "دال عدس، هویج، سیب‌زمینی و پیاز را با زردچوبه بپزید تا کاملاً نرم شوند.", "durationSeconds": 1500},
+      {"instruction": "با گوشت‌کوب برقی پوره کرده و با آبلیمو تازه سرو کنید.", "durationSeconds": 180}
+    ]
+  },
+  {
+    "title": "پلو زعفرانی با تن ماهی و شوید",
+    "titleEn": "Saffron Tuna Herb Rice",
+    "description": "وعده سریع و پرپروتئین دانشجویی و خانگی",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 35,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["پلو", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 2, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "تن ماهی", "quantity": 1, "unit": "pack", "isEssential": true, "isOptional": false},
+      {"name": "شوید", "quantity": 80, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "تن ماهی را ۲۰ دقیقه بجوشانید و برنج را با شوید دم کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "تخم‌مرغ آب‌پز با کره و نعناع (صبحانه سریع)",
+    "titleEn": "Spiced Boiled Eggs",
+    "description": "صبحانه ساده، سریع و پرفایده با تخم‌مرغ عسلی یا سفت",
+    "prepTimeMinutes": 2,
+    "cookTimeMinutes": 10,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["صبحانه", "سریع", "گیاهی", "رژیمی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "تخم‌مرغ", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 15, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "نمک", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "تخم‌مرغ‌ها را به مدت ۷ دقیقه برای عسلی یا ۱۰ دقیقه برای سفت بجوشانید.", "durationSeconds": 480}
+    ]
+  },
+  {
+    "title": "کله‌گنجشکی (خورشت سریع قلقلی)",
+    "titleEn": "Kallegonjeshki",
+    "description": "خورشت خانگی سریع با کوفته‌قلقلی، سیب‌زمینی نگینی و سس رب گوجه",
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "سریع", "سنتی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "گوشت را با پیاز رنده‌شده قلقلی و سرخ کنید.", "durationSeconds": 480},
+      {"instruction": "سیب‌زمینی نگینی و رب گوجه و آب اضافه کرده و ۲۵ دقیقه بپزید.", "durationSeconds": 1500}
+    ]
+  },
+  {
+    "title": "دمی ماست و برنج (رژیمی)",
+    "titleEn": "Light Yogurt Rice",
+    "description": "کته سبک و زودپز مناسب معده‌های حساس با ماست و نعناع",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 35,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["پلو", "رژیمی", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 1.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 15, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "برنج را نرم کته بپزید و با ماست و نعناع خشک سرو کنید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "خورشت کدو سبز و غوره",
+    "titleEn": "Zucchini & Sour Grape Stew",
+    "description": "خورشت سبک تابستانی با کدو سبز سرخ‌شده، مرغ و سس گوجه",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 55,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["خورشت", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "کدو سبز", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "مرغ", "quantity": 500, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "آبلیمو", "quantity": 2, "unit": "spoon", "isEssential": false, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ را با پیاز و رب گوجه بپزید.", "durationSeconds": 1800},
+      {"instruction": "کدوهای تفت‌داده و آبلیمو را در ۱۵ دقیقه آخر اضافه کنید.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "پلو گشنیز و سیر",
+    "titleEn": "Garlic Herb Rice",
+    "description": "پلو معطر و ساده همراه کباب یا مرغ",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["پلو", "گیاهی", "سریع"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "جعفری", "quantity": 100, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 30, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "سیر خردشده و سبزی را در کره تفت داده و با برنج دم بگذارید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "کوکو قارچ و پیازچه",
+    "titleEn": "Mushroom & Scallion Kuku",
+    "description": "کوکوی خوش‌طعم و سریع برای شام‌های شلوغ",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "قارچ", "quantity": 250, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "قارچ و پیاز را تفت دهید تا آبش خشک شود، سپس با تخم‌مرغ بپزید.", "durationSeconds": 600}
+    ]
+  },
+  {
+    "title": "تست فرنچ زعفرانی با عسل",
+    "titleEn": "Saffron French Toast",
+    "description": "صبحانه شیرین و معطر با نان تست، تخم‌مرغ، شیر، زعفران و گلاب",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "difficulty": "EASY",
+    "servings": 2,
+    "tags": ["صبحانه", "سریع", "گیاهی"],
+    "imageKey": "feast",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "تخم‌مرغ", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "شیر", "quantity": 0.5, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 20, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زعفران", "quantity": 0.5, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "تخم‌مرغ، شیر، زعفران و وانیل را هم زده، نان تست را در آن بزنید و در کره سرخ کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "سوپ شیر و ذرت سریع",
+    "titleEn": "Quick Creamy Corn Soup",
+    "description": "سوپ سفید فوری ۲۰ دقیقه‌ای با شیر، کره، آرد و ذرت",
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 20,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["آش و سوپ", "سریع", "گیاهی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "شیر", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "کره", "quantity": 30, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "آرد", "quantity": 2, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "هویج", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "آرد را در کره تفت دهید و شیر سرد را کم‌کم اضافه کرده هم بزنید تا غلیظ شود.", "durationSeconds": 900}
+    ]
+  },
+  {
+    "title": "خوراک عدس و سیب‌زمینی ادویه‌دار",
+    "titleEn": "Spiced Lentil & Potato",
+    "description": "خوراک گرم گیاهی با عدس، سیب‌زمینی، زیره و لیموترش",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 35,
+    "difficulty": "EASY",
+    "servings": 3,
+    "tags": ["گیاهی", "رژیمی", "سریع"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "عدس", "quantity": 200, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "رب گوجه", "quantity": 1, "unit": "spoon", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "پیاز، سیب‌زمینی نگینی و عدس را با زیره و زردچوبه بپزید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "پلو زیره و گوشت قلقلی",
+    "titleEn": "Cumin Rice with Meatballs",
+    "description": "پلو خوش‌عطر با زیره سیاه و سبز همراه کوفته‌قلقلی",
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 45,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پلو", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "برنج", "quantity": 3, "unit": "cup", "isEssential": true, "isOptional": false},
+      {"name": "گوشت چرخ کرده", "quantity": 300, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "زیره", "quantity": 1.5, "unit": "spoon", "isEssential": true, "isOptional": false},
+      {"name": "پیاز", "quantity": 1, "unit": "piece", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "برنج را با زیره دم بگذارید و قلقلی‌های سرخ‌شده را روی آن بچینید.", "durationSeconds": 1800}
+    ]
+  },
+  {
+    "title": "ماست و لبو (بورانی لبو)",
+    "titleEn": "Beetroot Yogurt Dip",
+    "description": "پیش‌غذای صورتی و جذاب زمستانی با لبو پخته، ماست چکیده و گردو",
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 4,
+    "tags": ["پیش‌غذا", "گیاهی", "رژیمی"],
+    "imageKey": "stew",
+    "isVegetarian": true,
+    "ingredients": [
+      {"name": "لبو", "quantity": 2, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "ماست", "quantity": 350, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیر", "quantity": 1, "unit": "piece", "isEssential": false, "isOptional": true},
+      {"name": "گردو", "quantity": 40, "unit": "g", "isEssential": false, "isOptional": true}
+    ],
+    "steps": [
+      {"instruction": "لبو پخته و خنک را رنده کرده و با ماست چکیده، سیر و گردو مخلوط کنید.", "durationSeconds": 300}
+    ]
+  },
+  {
+    "title": "سالاد الویه خانگی ایرانی",
+    "titleEn": "Persian Olivier Salad",
+    "description": "سالاد مجلسی پرطرفدار با سینه مرغ ریش‌شده، سیب‌زمینی، تخم‌مرغ، نخودفرنگی و خیارشور",
+    "prepTimeMinutes": 30,
+    "cookTimeMinutes": 40,
+    "difficulty": "EASY",
+    "servings": 6,
+    "tags": ["پیش‌غذا", "مجلسی", "سنتی"],
+    "imageKey": "feast",
+    "isVegetarian": false,
+    "ingredients": [
+      {"name": "مرغ", "quantity": 400, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سیب‌زمینی", "quantity": 4, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "تخم‌مرغ", "quantity": 3, "unit": "piece", "isEssential": true, "isOptional": false},
+      {"name": "نخود فرنگی", "quantity": 150, "unit": "g", "isEssential": false, "isOptional": true},
+      {"name": "خیارشور", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false},
+      {"name": "سس مایونز", "quantity": 150, "unit": "g", "isEssential": true, "isOptional": false}
+    ],
+    "steps": [
+      {"instruction": "مرغ، سیب‌زمینی و تخم‌مرغ را آب‌پز کرده، خنک و رنده یا ریش‌ریش کنید.", "durationSeconds": 1800},
+      {"instruction": "با خیارشور نگینی، نخودفرنگی و سس مایونز و آبلیمو مخلوط کرده و ۲ ساعت در یخچال بگذارید.", "durationSeconds": 600}
+    ]
+  }
+]
+

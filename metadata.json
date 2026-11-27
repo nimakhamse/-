@@ -1,0 +1,6 @@
+{
+  "name": "آشپزخانه من",
+  "description": "اپلیکیشن کاملاً آفلاین مدیریت مواد غذایی خانه و پیشنهاد هوشمند دستور پخت‌های ایرانی بر اساس موجودی و تاریخ انقضا",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
